@@ -1,4 +1,4 @@
-## IV CSE CStudent Projects (2026)
+## IV CSE C Student Projects (2026)
 
 * [Adaptive federated multi agent deep reinforcement learning for clinical imaging applications ](https://github.com/ashishkatta11/adaptive-federated-deep-reinforcement-learning-for-clinical-imaging-applications)
 * [AI-lend sense: Predictive and Explainable loan Decision system ](https://github.com/bhavyabhargavi/LOAN-DECISION-SYSTEM-.git)
