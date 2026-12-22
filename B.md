@@ -2,7 +2,7 @@
 
 | H.T.No of the Student(s) | Project Title | GITHUB LINKS |
 | :--- | :--- | :--- |
-| 227R1A0566<br>227R1A0569<br>237R5A0510<br>227R1A05C5 | MCP-AI: A Multi-Agent Architecture Using Large Language Models for Automated Enterprise Project Allocation | https://github.com |
+| 227R1A0566<br>227R1A0569<br>237R5A0510<br>227R1A05C5 | MCP-AI: A Multi-Agent Architecture Using Large Language Models for Automated Enterprise Project Allocation | https://github.com/ashajyothi06/MCP_project |
 | 227R1A0572<br>227R1A0573<br>227R1A0568 | ALZHEIMER'S DISEASE PREDICTION FROM MRI IMAGES USING A HYBRID CNN-SVM MODEL | https://github.com*(cut off)* |
 | 227R1A0578<br>237R5A0512<br>227R1A0577 | AN EDGE BASED MULTIMODAL HUMAN COMPUTER INTERACTION SYSTEM FOR TOUCHLESS CONTROL USING GESTURE AND VOICE | `#VALUE!`<br>https://github.com/Aishu707/Gesture-And-Voice-Assistant-Control-Based-Virtual-*(cut off)* |
 | 237R5A0513<br>227R1A0567<br>227R1A0584 | AN END TO END ENSEMBLE MACHINE LEARNING FRAMEWORK FOR WATER POTABILITY PREDICTION USING PHYSICOCHEMICAL PARAMETERS | https://github.com |
