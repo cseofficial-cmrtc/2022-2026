@@ -11,7 +11,7 @@
 * [Real-time travel alert and notification system ](https://github.com/padmini128/Real-time-travel-alert-and-notification-system.git)
 * [Explainable Hybrid Ensemble Model for multidimensional Employee outcome prediction in HR system](https://github.com/harshithae5/EXPLAINABLE-HYBRID-ENSEMBLE-MODEL-FOR-MULTI-DIMENSIONAL-EMPLOYEE-OUTCOME-PREDICTION-IN-HR-SYSTEMS)
 * [Blockchain enabled Legal Case Management and  secure Document verification system using Hybrid MERN architecture](https://github.com/sahithikasanagottu13/Legal-case-Management.git)
-* [AI Driven Mock Interviewer: Evolution in Students' Preparation   ](GitHub https://share.google/tZFLlHuB8uPDbjnpm)
+* [AI Driven Mock Interviewer: Evolution in Students' Preparation](https://share.google/tZFLlHuB8uPDbjnpm)
 * [Personalized intelligent voice-assisted AI trip planning system](https://github.com/vetukurivinay111/AI-TRIP-PLANNER)
 * [AI-based diet and fitness planner](https://github.com/PottiRamya/AI---Based-diet-and-fitness-planner)
 * [MCPTASKFlow AI Augmented Agile Management System](https://github.com/Shirisha-Lakdaram/MCPTaskFlow-AI-Augmented-Agile-Management-System)
