@@ -5,7 +5,7 @@
 * [An edge based multimodal human computer interaction system for touchless control using gesture and voice](https://github.com/Aishu707/Gesture-And-Voice-Assistant-Control-Based-Virtual-Mouse..git)
 * [An end to end ensemble machine learning framework for water potability prediction using physicochemical parameters](https://github.com/kondasravya36/Major-project)
 * [Non-invasive blood group classification using fingerprint images and deep residual learning](https://github.com/gousiya2412/Non-Invasive-blood-group-classification-using-fingerprint-images-)
-* [Behavioral analysis using nlp in ai-driven coding assessment systems](htps://github.com/pooja330/hevioral-analysis-using-nlp-in-ai-driven-codingassessment-systems)
+* [Behavioral analysis using nlp in ai-driven coding assessment systems](https://github.com/pooja330/hevioral-analysis-using-nlp-in-ai-driven-codingassessment-systems)
 * [Comparative analysis of machine learning algorithms for financial fraud detection](https://github.com/keerthi-prudviraj/Financial-FraudDetection.g)
 * [An intelligent heart disease prediction system using machine learning techniques](https://github.com/malleshwari2728)
 * [Probabilistic customer lifetime value modeling using rfm features and pareto/nbd-gamma estimation](https://github.com/swarateja2005/PROBABILISTIC-CUSTOMER-LIFETIME-)
