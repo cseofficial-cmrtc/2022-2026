@@ -1,4 +1,6 @@
 ## IV CSE B Student Projects (2026)
+|S.No|Student Roll Nos|Project Titles|
+|---|---|---|
 
 * [Mcp-ai: a multi-agent architecture using large language models for automated enterprise project allocation](https://github.com/ashajyothi06/MCP_project)
 * [Alzheimer's disease prediction from mri images using a hybrid cnn-svm model](https://github.com/Bharugoud1024/ALZHEIMER-DISEASE-PREDICTION-FROM-MRI-)
