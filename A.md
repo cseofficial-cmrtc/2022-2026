@@ -24,5 +24,5 @@
 | 227R1A0503<br>227R1A0522<br>227R1A0557 | Crypto trends using Blockchain Technology | https://github.com/adityarao1234/Crypto-Trends-using-Block-Chain-technology |
 | 227R1A0525<br>227R1A0536 | Blockchain solution for securing healthcare data | https://github.com/varunvarma36/Blockchain-and-Ai-Solution-For-Securing-Health-Care-Data- |
 | 227R1A0537<br>227R1A0561<br>227R1A0563 | Intelligent Resume Analysis and Skills Matching using NLP | https://github.com/kiran-37/INTELLIGENT-RESUME-ANALYSIS-AND-SKILL-MATCHING-USING-NLP |
-| 227R1A00552<br>227R1A0540<br>237R5A0503 | Tracking Missing People using Image Processing , ML and postars database | Sufiyan40/missing_tracker_person https://share.google/CiptgRJ0joAUAIxHL |
+| 227R1A00552<br>227R1A0540<br>237R5A0503 | Tracking Missing People using Image Processing , ML and postars database | https://github.com/Sufiyan40/missing_tracker_person |
 | 237R5A0506<br>237R5A0502<br>227R1A0564 | A Robust ADPVD- Based Image Steganography sytem for Secure Data Hiding | https://github.com/rishikbabu/-A-Robust-ADPVD-based-image-steganography-system-Major-Project |
