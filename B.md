@@ -16,8 +16,8 @@
 | 227R1A0583<br>227R1A0589<br>227R1A05A5 | AI INTERVIEW ASSISTANT WITH VOICE ANALYSIS | https://github.com/Sathwikaodela/AI-Interview-Assistant-with-Voice-Analysis- |
 | 227R1A0590<br>227R1A0582<br>227R1A05A6 | MENTOR CONNECT PLATFORM: A SECURE AND VERIFIED WEB-BASED MENTORSHIP MANAGEMENT SYSTEM | https://github.com/LaxmiprasannaOllamalla/Mentor_Connect_Platform |
 | 227R1A0593<br>227R1A0594<br>227R1A05A7 | PREDICTIVE MAINTENANCE IN MANUFACTURING IDENTIFY POTENTIAL EQUIPMENT FAILURES IN ADVANCE USING IOT SENSOR DATA AND ANOMALY DETECTION | https://github.com/ |
-| 227R1A0595<br>227R1A05A3<br>227R1A05B2 | A Semi Supervised Entropy Aware Machine Learning Model For DDOS Attack Identification | *(cut off)*1A05A3Nausheen/A-Semi-Supervised-Entropy-Aware-MachineLearning-Model-for-DD*(cut off)* |
-| 227R1A05A4<br>227R1A05B0<br>227R1A05B3 | MULTI-TASK CONVOLUTIONAL NEURAL NETWORKS FOR TELUGU POETIC METRE CLASSIFICATION | *(cut off)*om/Archana-0918/Multi-Task-Convolutional-Neural-Networks-for-Telugu-Poetic-Metre |
+| 227R1A0595<br>227R1A05A3<br>227R1A05B2 | A Semi Supervised Entropy Aware Machine Learning Model For DDOS Attack Identification | https://github.com/227R1A05A3Nausheen/A-Semi-Supervised-Entropy-Aware-MachineLearning-Model-for-DDoS-Attack-Identification|
+| 227R1A05A4<br>227R1A05B0<br>227R1A05B3 | MULTI-TASK CONVOLUTIONAL NEURAL NETWORKS FOR TELUGU POETIC METRE CLASSIFICATION | https://github.com/Archana-0918/Multi-Task-Convolutional-Neural-Networks-for-Telugu-Poetic-Metre |
 | 227R1A05A8<br>227R1A05B7<br>227R1A05B4<br>227R1A05B1 | Incorporating Meteorological Data and Pesticide Usage for Crop Yield Prediction Using Machine Learning | https://github.com/Sairani10/CROP-YIELD-PREDICTION-USING-MACHINE-LEARNING |
 | 227R1A05A9<br>227R1A05B5<br>227R1A05B8<br>237R5A0509 | Empowering Women: A Data-Driven Safety Prediction Framework Using Machine Learning | https://github.com/ShirishaReddyrajula/A-DATA-DRIVEN-WOMEN-SAFETY- |
 | 227R1A05C1<br>227R1A05B9 | A Hybrid Approach for Stock Market Sentiment and Price Movement Analysis using Machine Learning | https://github.com/soumyasahu08/Stock-Market-Sentiment-And-Price-moment-Analysis.git |
