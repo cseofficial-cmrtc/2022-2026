@@ -1,6 +1,6 @@
-# Department of Computer Science — Student Projects
+# Department of Computer Science — Student Projects Batch 2022-26
 
-Welcome to our official repository of student capstone and mini-projects.
+Welcome to our official repository of student capstone projects.
 
 ## Browse by Section
 * [CSE A](./A.md)
